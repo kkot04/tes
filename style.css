@@ -1,0 +1,173 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Montserrat', sans-serif;
+  background:black;
+  color:white;
+}
+
+.hero{
+  min-height:100vh;
+  background:
+  linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.8)),
+  url('paintball.jpg');
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    to bottom,
+    rgba(0,0,0,.3),
+    rgba(0,0,0,.9)
+  );
+}
+
+.container{
+  position:relative;
+  z-index:2;
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  padding:40px 0;
+}
+
+.top-text{
+  text-align:center;
+  letter-spacing:4px;
+  color:#d6a400;
+  margin-bottom:20px;
+  font-weight:600;
+}
+
+h1{
+  font-family:'Anton', sans-serif;
+  font-size:120px;
+  line-height:1;
+  text-transform:uppercase;
+}
+
+h2{
+  font-size:70px;
+  color:#ffb300;
+  margin-top:-10px;
+  font-style:italic;
+  margin-bottom:30px;
+}
+
+.subtitle{
+  max-width:700px;
+  font-size:22px;
+  line-height:1.6;
+  margin-bottom:50px;
+}
+
+.info-box{
+  background:rgba(0,0,0,.5);
+  border:2px solid #ffb300;
+  padding:30px;
+  max-width:700px;
+  margin-bottom:50px;
+  backdrop-filter:blur(4px);
+}
+
+.info-box h3{
+  font-size:42px;
+  margin-bottom:25px;
+  line-height:1.3;
+}
+
+.info-box span{
+  color:#ffb300;
+}
+
+.info-box ul{
+  list-style:none;
+}
+
+.info-box li{
+  margin-bottom:15px;
+  font-size:20px;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:60px;
+}
+
+.card{
+  flex:1;
+  min-width:250px;
+  border:1px solid #ffb300;
+  padding:25px;
+  background:rgba(255,255,255,.03);
+}
+
+.card h4{
+  color:#ffb300;
+  margin-bottom:15px;
+  font-size:24px;
+}
+
+.card p{
+  line-height:1.6;
+}
+
+.bottom{
+  display:flex;
+  gap:60px;
+  flex-wrap:wrap;
+  margin-bottom:50px;
+}
+
+.small-title{
+  color:#ffb300;
+  margin-bottom:10px;
+  text-transform:uppercase;
+}
+
+.bottom h3{
+  font-size:40px;
+}
+
+.btn{
+  display:inline-block;
+  background:#ffb300;
+  color:black;
+  padding:18px 40px;
+  text-decoration:none;
+  font-weight:700;
+  font-size:22px;
+  border-radius:8px;
+  transition:.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+  background:white;
+}
+
+@media(max-width:900px){
+
+  h1{
+    font-size:70px;
+  }
+
+  h2{
+    font-size:45px;
+  }
+
+  .info-box h3{
+    font-size:30px;
+  }
+
+}
